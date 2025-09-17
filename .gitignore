@@ -72,3 +72,13 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Content files
+Content/ThirdPerson/*
+Content/StarterContent/*
+Content/__ExternalObjects__/*
+Content/__ExternalActors__/*
+Content/VRS_LowPolyNatureEssentials/*
+Content/LevelPrototyping/*
+Content/Characters/*
+Content/Input/*
